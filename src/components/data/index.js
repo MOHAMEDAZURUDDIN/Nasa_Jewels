@@ -41,7 +41,7 @@ export const Products = [
   {
     id: "E1",
     name: "Bow and Heart Earrings",
-    price: 1200,
+    price: 99,
     description:
       "Charming earrings featuring a bow and heart design, perfect for romantic occasions.",
     ratings: 4.7,
@@ -55,7 +55,7 @@ export const Products = [
   {
     id: "E2",
     name: "Maroon Acrylic Chain Link Drop",
-    price: 950,
+    price: 89,
     description:
       "Bold maroon acrylic earrings with chain link drop for a trendy look.",
     ratings: 4.5,
@@ -69,7 +69,7 @@ export const Products = [
   {
     id: "E3",
     name: "Pearl Drop Earrings",
-    price: 780,
+    price: 139,
     description:
       "Elegant pearl drop earrings with a timeless, sophisticated style.",
     ratings: 4.6,
@@ -83,7 +83,7 @@ export const Products = [
   {
     id: "E4",
     name: "Minimal Pearl Drop Earrings",
-    price: 1450,
+    price: 139,
     description:
       "Sleek pearl drop earrings with a minimalist design for everyday elegance.",
     ratings: 4.8,
@@ -97,7 +97,7 @@ export const Products = [
   {
     id: "E5",
     name: "Pink Red and White Enamel Earrings",
-    price: 600,
+    price: 89,
     description:
       "Vibrant enamel earrings in pink, red, and white for a playful touch.",
     ratings: 4.3,
@@ -111,7 +111,7 @@ export const Products = [
   {
     id: "E6",
     name: "Pomellato Iconica Rose Earrings",
-    price: 1800,
+    price: 69,
     description:
       "Luxurious rose gold earrings inspired by Pomellato's iconic design.",
     ratings: 4.9,
@@ -125,7 +125,7 @@ export const Products = [
   {
     id: "E7",
     name: "Sophie Bille Brahe Botticelli Earrings",
-    price: 1050,
+    price: 129,
     description:
       "Artistic earrings inspired by Botticelli, blending elegance and creativity.",
     ratings: 4.4,
@@ -139,7 +139,7 @@ export const Products = [
   {
     id: "E8",
     name: "Teardrop Silver Ava Earrings",
-    price: 1300,
+    price: 69,
     description:
       "Graceful teardrop silver earrings for a polished, versatile look.",
     ratings: 4.7,
@@ -157,7 +157,7 @@ export const Products = [
   {
     id: "N1",
     name: "Aldo Adwaredia Necklace",
-    price: 3200,
+    price: 299,
     description:
       "Exquisite necklace with intricate Aldo Adwaredia design for bold elegance.",
     ratings: 4.9,
@@ -171,7 +171,7 @@ export const Products = [
   {
     id: "N2",
     name: "Cultured Pearl Lariat Toggle",
-    price: 2100,
+    price: 349,
     description:
       "Sophisticated lariat necklace with cultured pearls and toggle clasp.",
     ratings: 4.5,
@@ -185,7 +185,7 @@ export const Products = [
   {
     id: "N3",
     name: "Delicate Rose Colored Pendant",
-    price: 2500,
+    price: 349,
     description:
       "Subtle rose-colored pendant necklace for understated elegance.",
     ratings: 4.6,
@@ -199,7 +199,7 @@ export const Products = [
   {
     id: "N4",
     name: "Classic Pearl Necklace",
-    price: 1850,
+    price: 249,
     description:
       "Timeless single pearl necklace for a refined and elegant look.",
     ratings: 4.4,
@@ -213,7 +213,7 @@ export const Products = [
   {
     id: "N5",
     name: "Pearls and Crystal Encrusted Necklace",
-    price: 1990,
+    price: 249,
     description:
       "Stunning necklace with pearls and crystal encrusting for a glamorous shine.",
     ratings: 4.7,
@@ -227,7 +227,7 @@ export const Products = [
   {
     id: "N6",
     name: "Pineapple Charm Necklace",
-    price: 1750,
+    price: 299,
     description: "Playful pineapple-shaped charm necklace for a quirky style.",
     ratings: 4.5,
     images: Necklace6,
@@ -240,7 +240,7 @@ export const Products = [
   {
     id: "N7",
     name: "Rectangular Blue Gemstone Necklace",
-    price: 2800,
+    price: 299,
     description:
       "Bold necklace featuring a striking rectangular blue gemstone.",
     ratings: 4.8,
@@ -254,7 +254,7 @@ export const Products = [
   {
     id: "N8",
     name: "Snowflake Necklace",
-    price: 1550,
+    price: 299,
     description: "Delicate snowflake-inspired necklace for a wintery charm.",
     ratings: 4.3,
     images: Necklace8,
@@ -271,7 +271,7 @@ export const Products = [
   {
     id: "B1",
     name: "Black Enamel Butterfly Bracelet",
-    price: 2300,
+    price: 399,
     description:
       "Elegant bracelet with black enamel butterfly accents for a chic style.",
     ratings: 4.6,
@@ -285,7 +285,7 @@ export const Products = [
   {
     id: "B2",
     name: "Butterfly Mother-of-Pearl Bracelet",
-    price: 1750,
+    price: 399,
     description:
       "Contemporary bracelet with butterfly-inspired mother-of-pearl design.",
     ratings: 4.5,
@@ -299,7 +299,7 @@ export const Products = [
   {
     id: "B3",
     name: "Classic Ivory Allure Bracelet",
-    price: 1900,
+    price: 349,
     description: "Timeless ivory bracelet with a classic, alluring design.",
     ratings: 4.8,
     images: Bracelet3,
@@ -312,7 +312,7 @@ export const Products = [
   {
     id: "B4",
     name: "Black Onyx Cuff Bracelet",
-    price: 850,
+    price: 299,
     description: "Bold cuff bracelet featuring a striking black onyx stone.",
     ratings: 4.3,
     images: Bracelet4,
@@ -325,7 +325,7 @@ export const Products = [
   {
     id: "B5",
     name: "Floral Design Cuff Bracelet",
-    price: 2100,
+    price: 349,
     description:
       "Intricate floral-designed cuff bracelet for a feminine touch.",
     ratings: 4.7,
@@ -339,7 +339,7 @@ export const Products = [
   {
     id: "B6",
     name: "Flower Designer Bracelet",
-    price: 1200,
+    price: 299,
     description:
       "Delicate bracelet with a flower-inspired design for everyday wear.",
     ratings: 4.2,
@@ -353,7 +353,7 @@ export const Products = [
   {
     id: "B7",
     name: "Olive Leaf Bracelet",
-    price: 1650,
+    price: 349,
     description: "Nature-inspired bracelet with elegant olive leaf motifs.",
     ratings: 4.9,
     images: Bracelet7,
@@ -366,7 +366,7 @@ export const Products = [
   {
     id: "B8",
     name: "Zirconia Bracelet",
-    price: 1400,
+    price: 349,
     description: "Sparkling zirconia bracelet for a glamorous, adjustable fit.",
     ratings: 4.4,
     images: Bracelet8,
@@ -383,7 +383,7 @@ export const Products = [
   {
     id: "SR1",
     name: "Elastic Scrunchie",
-    price: 450,
+    price: 49,
     description: "Comfortable elastic scrunchie for a secure and stylish hold.",
     ratings: 4.3,
     images: Scrunchie1,
@@ -396,7 +396,7 @@ export const Products = [
   {
     id: "SR2",
     name: "Fabric Scrunchie Set",
-    price: 650,
+    price: 69,
     description: "Versatile set of fabric scrunchies in assorted patterns.",
     ratings: 4.5,
     images: Scrunchie2,
@@ -409,7 +409,7 @@ export const Products = [
   {
     id: "SR3",
     name: "Hand-Block Printed Cotton Scrunchie",
-    price: 500,
+    price: 49,
     description: "Unique hand-block printed cotton scrunchie for a boho vibe.",
     ratings: 4.4,
     images: Scrunchie3,
@@ -422,7 +422,7 @@ export const Products = [
   {
     id: "SR4",
     name: "Loop Scarf Scrunchie",
-    price: 550,
+    price: 69,
     description: "Stylish loop scarf scrunchie for a chic hair accessory.",
     ratings: 4.6,
     images: Scrunchie4,
@@ -435,7 +435,7 @@ export const Products = [
   {
     id: "SR5",
     name: "Nylon Scrunchie",
-    price: 400,
+    price: 20,
     description: "Durable nylon scrunchie for a sleek and practical look.",
     ratings: 4.2,
     images: Scrunchie5,
@@ -448,7 +448,7 @@ export const Products = [
   {
     id: "SR6",
     name: "Pearl-Embellished Bow Scrunchie",
-    price: 700,
+    price: 30,
     description:
       "Elegant scrunchie with pearl-embellished bow for a luxurious touch.",
     ratings: 4.8,
@@ -462,7 +462,7 @@ export const Products = [
   {
     id: "SR7",
     name: "Silk Scrunchie",
-    price: 600,
+    price: 30,
     description: "Smooth silk scrunchie for gentle hair care and elegance.",
     ratings: 4.7,
     images: Scrunchie7,
@@ -475,7 +475,7 @@ export const Products = [
   {
     id: "SR8",
     name: "Velvet Scrunchie",
-    price: 550,
+    price: 49,
     description:
       "Plush velvet scrunchie for a soft and stylish hair accessory.",
     ratings: 4.4,
